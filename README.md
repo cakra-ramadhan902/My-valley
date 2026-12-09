@@ -1,2 +1,2 @@
-# My-valley
-Feel free to look around My valley, most of it is self explanatory. Nothing fancy in My valley, just work I wanted to keep around. My valley began as a weekend thing and slowly grew from there.
+# My valley
+Run `bash tool.sh [directory]` to count immediate entries, including hidden ones, without following symlinks. Requires Bash; defaults to the current directory.
