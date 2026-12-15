@@ -11,7 +11,7 @@ parse_args() {
 
   if [[ ${1-} == -- ]]; then
     shift
-  elif (( $# == 1 )) && [[ $1 == --help ]]; then
+  elif (( $# == 1 )) && [[ $1 == --help || $1 == -h ]]; then
     show_help=1
     return 0
   fi

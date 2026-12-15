@@ -24,13 +24,16 @@ check 'ordinary directory' valley 0 0 valley
 check 'spaces preserved' 'my valley' 0 0 'my valley'
 check 'empty argument preserved' '' 0 0 ''
 check 'help option' . 1 0 --help
+check 'short help option' . 1 0 -h
 check 'separator alone' . 0 0 --
 check 'literal help directory' --help 0 0 -- --help
+check 'literal short help directory' -h 0 0 -- -h
 check 'literal separator directory' -- 0 0 -- --
 check 'directory after separator' valley 0 0 -- valley
 check 'empty directory after separator' '' 0 0 -- ''
 check 'too many arguments' . 0 2 one two
 check 'help with extra argument' . 0 2 --help extra
+check 'short help with extra argument' . 0 2 -h extra
 check 'too many after separator' . 0 2 -- one two
 
 printf 'All argument-parsing tests passed.\n'
