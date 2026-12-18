@@ -14,6 +14,8 @@ parse_args() {
   elif (( $# == 1 )) && [[ $1 == --help || $1 == -h ]]; then
     show_help=1
     return 0
+  elif [[ ${1-} == -* ]]; then
+    return 2
   fi
 
   if (( $# > 1 )); then

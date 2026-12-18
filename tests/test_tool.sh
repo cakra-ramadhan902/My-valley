@@ -35,5 +35,12 @@ check 'too many arguments' . 0 2 one two
 check 'help with extra argument' . 0 2 --help extra
 check 'short help with extra argument' . 0 2 -h extra
 check 'too many after separator' . 0 2 -- one two
+check 'unknown long option' . 0 2 --hlep
+check 'unknown short option' . 0 2 -x
+check 'dash-prefixed directory needs separator' . 0 2 -valley
+check 'literal unknown long option' --hlep 0 0 -- --hlep
+check 'literal unknown short option' -x 0 0 -- -x
+check 'dash-prefixed directory after separator' -valley 0 0 -- -valley
+check 'relative dash-prefixed directory' ./-valley 0 0 ./-valley
 
 printf 'All argument-parsing tests passed.\n'
